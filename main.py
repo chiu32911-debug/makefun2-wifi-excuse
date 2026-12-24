@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
+# The one-line entry, exactly as judged.
 ENTRY = "I didn't drop your call; I promoted it to a buffering experience so you could appreciate the silence."
 
 
