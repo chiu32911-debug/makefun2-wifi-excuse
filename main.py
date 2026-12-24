@@ -1,8 +1,8 @@
-"""Write the entry line to /output/entry.txt (and print it)."""
+"""Write the entry line to /output/entry.txt (and print it). Stdlib only."""
 
 from pathlib import Path
 
-# The one-line entry, exactly as judged.
+# The one-line entry, exactly as the house judge reads it.
 ENTRY = "I didn't drop your call; I promoted it to a buffering experience so you could appreciate the silence."
 
 
