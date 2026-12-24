@@ -1,9 +1,19 @@
-"""The Funniest One-Line Excuse Your Wi-Fi Router Gave for Dropping Your Call."""
+"""Write the entry line to /output/entry.txt (and print it)."""
+
+from pathlib import Path
 
 ENTRY = "I didn't drop your call; I promoted it to a buffering experience so you could appreciate the silence."
 
 
 def main() -> None:
+    try:
+        out = Path("/output/entry.txt")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(ENTRY + "\n", encoding="utf-8")
+    except OSError:
+        out = Path("output/entry.txt")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(ENTRY + "\n", encoding="utf-8")
     print(ENTRY)
 
 
